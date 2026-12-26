@@ -73,7 +73,7 @@ The system uses a normalized PostgreSQL schema designed for integrity and effici
 
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/Yashb404/Annotex.git
+    git clone https://github.com/myaumyauverse/Annotex.git
     cd Annotex
     ```
 
